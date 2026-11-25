@@ -1,0 +1,19 @@
+/cirpal /en/cirpal/ 302
+/cirpal/* /en/cirpal/:splat 302
+/international-business-development /en/international-business-development/ 302
+/international-business-development/* /en/international-business-development/:splat 302
+/country-master /en/country-master/ 302
+/country-master/* /en/country-master/:splat 302
+/circular-materials /en/circular-materials/ 302
+/circular-materials/* /en/circular-materials/:splat 302
+/partner-access /en/partner-access/ 302
+/partner-access/* /en/partner-access/:splat 302
+/thailand /en/thailand/ 302
+/thailand/* /en/thailand/:splat 302
+/privacy /en/privacy/ 302
+/privacy/* /en/privacy/:splat 302
+/legal /en/legal/ 302
+/legal/* /en/legal/:splat 302
+
+/downloads/TREON_CIPA_Project_Profile_DE_2026-11-13.pdf /de/partner-access/?package=commercial 302
+/downloads/TREON_CIPA_Project_Profile_EN_2026-11-13.pdf /en/partner-access/?package=commercial 302

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.treon.global/sitemap.xml
+Sitemap: https://treon.global/sitemap.xml
