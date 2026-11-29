@@ -86,7 +86,7 @@ body{font-size:18px;line-height:1.65}h1,h2,h3{hyphens:none;word-break:normal;ove
 
 .r60-chart-scroll{overflow:auto;max-width:100%;scrollbar-color:#76a7b0 #e6eff1}.r60-chart-hint{display:none}.r60-chart-scroll:focus-visible{outline:3px solid #008b95;outline-offset:3px}@media(max-width:800px){.r60-chart-scroll img{min-width:720px}.r60-chart-hint{display:block;font-size:.875rem!important;color:#496b7e;margin:.7rem 0}}
 
-/* R75 editorial and data presentation */
+/* R76 editorial and data presentation */
 .r72-home .r37-copy h1{max-width:19ch;font-size:clamp(2rem,5.5vw,5rem);line-height:1.04;overflow-wrap:break-word}
 .r72-photo{margin:0;min-width:0}
 .r72-photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
