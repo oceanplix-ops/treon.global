@@ -1,5 +1,72 @@
-(()=>{'use strict';const s=document.getElementById('requested-material');if(!s)return;const q=new URLSearchParams(location.search).get('package');if(['technical','commercial','investment','investment-deck'].includes(q))s.value=q;if(q==='investment'||q==='investment-deck'){const k=document.getElementById('enquiry-kind');if(k){k.value='investment';k.dispatchEvent(new Event('change',{bubbles:true}))}}})();
+(() => {
+  'use strict';
+  const form = document.getElementById('partner-form');
+  const guide = document.getElementById('guided-enquiry');
+  if (!form || !guide) return;
 
-(()=>{'use strict';const d=document.getElementById('guided-enquiry');if(!d)return;const q=new URLSearchParams(location.search);if(q.has('package')||q.get('topic')==='investment'||location.hash==='#partner-form')d.open=true;document.querySelectorAll('a[href="#partner-form"]').forEach(a=>a.addEventListener('click',()=>{d.open=true;requestAnimationFrame(()=>document.getElementById('partner-form')?.scrollIntoView({block:'start'}))}));})();
+  const query = new URLSearchParams(window.__treonPreviewQuery ?? location.search);
+  const hash = window.__treonPreviewHash ?? location.hash;
+  const material = query.get('package');
+  if (['technical', 'commercial'].includes(material)) {
+    form.elements.namedItem('requested-material').value = material;
+  }
+  if (material || hash === '#partner-form') guide.open = true;
 
-(()=>{'use strict';const f=document.getElementById('partner-form'),s=document.getElementById('requested-material');if(!f||!s)return;function apply(){if(s.value!=='investment-deck')return;const k=document.getElementById('enquiry-kind');if(k&&k.value!=='investment'){k.value='investment';k.dispatchEvent(new Event('change',{bubbles:true}));}const h=document.querySelector('main h1'),intro=document.querySelector('main .intro');if(h)h.textContent=f.dataset.deckTitle;if(intro)intro.textContent=f.dataset.deckIntro;document.title=f.dataset.deckTitle+' | TREON';const direct=document.getElementById('r48-email-direct');if(direct)direct.href='mailto:info@treon.global?subject='+encodeURIComponent(f.dataset.deckTitle)+'&body='+encodeURIComponent(f.dataset.deckName+'\n\n');}s.addEventListener('change',apply);document.getElementById('enquiry-kind')?.addEventListener('change',()=>{if(s.value==='investment-deck'&&document.getElementById('enquiry-kind').value!=='investment')s.value='general';});apply();})();
+  document.querySelectorAll('a[href="#partner-form"]').forEach(link => {
+    link.addEventListener('click', () => {
+      guide.open = true;
+      requestAnimationFrame(() => form.scrollIntoView({ block: 'start' }));
+    });
+  });
+
+  const button = document.getElementById('prepare-email');
+  const panel = document.getElementById('prepared-email');
+  const preview = document.getElementById('email-preview');
+  const openEmail = document.getElementById('open-prepared-email');
+  const status = document.getElementById('form-status');
+
+  function prepareEmail() {
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    if (String(data.get('website') || '').trim()) return;
+
+    const title = form.querySelector('legend').textContent.trim();
+    const lines = [title, ''];
+    for (const name of ['name', 'company', 'email', 'country', 'requested-material', 'project']) {
+      const field = form.elements.namedItem(name);
+      const label = field.closest('label')?.firstChild?.textContent.trim()
+        || document.querySelector('label[for="' + name + '"]').textContent.trim();
+      const value = field.tagName === 'SELECT' ? field.selectedOptions[0].textContent : data.get(name);
+      lines.push(label + ': ' + String(value).trim(), '');
+    }
+
+    preview.value = lines.join('\n');
+    openEmail.href = 'mailto:info@treon.global?subject='
+      + encodeURIComponent('TREON – ' + title) + '&body=' + encodeURIComponent(preview.value);
+    panel.hidden = false;
+    preview.focus();
+    panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  button.addEventListener('click', prepareEmail);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    prepareEmail();
+  });
+  form.addEventListener('input', () => {
+    panel.hidden = true;
+    openEmail.removeAttribute('href');
+    if (status) status.textContent = '';
+  });
+  document.getElementById('copy-prepared-email').addEventListener('click', async event => {
+    const copy = event.currentTarget;
+    try {
+      await navigator.clipboard.writeText(preview.value);
+      if (status) status.textContent = copy.dataset.labelSuccess;
+    } catch {
+      preview.focus();
+      preview.select();
+      if (status) status.textContent = copy.dataset.labelFailure;
+    }
+  });
+})();

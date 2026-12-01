@@ -1,7 +1,5 @@
 /cirpal /en/cirpal/ 302
 /cirpal/* /en/cirpal/:splat 302
-/international-business-development /en/international-business-development/ 302
-/international-business-development/* /en/international-business-development/:splat 302
 /country-master /en/country-master/ 302
 /country-master/* /en/country-master/:splat 302
 /circular-materials /en/circular-materials/ 302
@@ -17,3 +15,15 @@
 
 /downloads/TREON_CIPA_Project_Profile_DE_2026-11-13.pdf /de/partner-access/?package=commercial 302
 /downloads/TREON_CIPA_Project_Profile_EN_2026-11-13.pdf /en/partner-access/?package=commercial 302
+/de/international-business-development /de/partner-access/#deck 302
+/de/international-business-development/* /de/partner-access/#deck 302
+/en/international-business-development /en/partner-access/#deck 302
+/en/international-business-development/* /en/partner-access/#deck 302
+/fr/international-business-development /fr/partner-access/#deck 302
+/fr/international-business-development/* /fr/partner-access/#deck 302
+/it/international-business-development /it/partner-access/#deck 302
+/it/international-business-development/* /it/partner-access/#deck 302
+/zh/international-business-development /zh/partner-access/#deck 302
+/zh/international-business-development/* /zh/partner-access/#deck 302
+/international-business-development /en/partner-access/#deck 302
+/international-business-development/* /en/partner-access/#deck 302
