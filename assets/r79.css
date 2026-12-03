@@ -67,3 +67,35 @@
   text-align:center;
   width:100%;
 }
+
+.r81-investor {background:#eef4f6;color:#12324a}
+.r81-investor > .r51-wrap {
+  box-sizing:border-box;
+  padding:clamp(1.25rem,3vw,2rem);
+  border-radius:14px;
+  background:linear-gradient(125deg,#102e43,#15484d);
+  color:#f4fbff;
+}
+.r81-investor h2 {color:inherit;margin:0 0 .6rem;font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.15}
+.r81-investor p {margin:0 0 1rem;color:#d8ebef}
+.r81-investor-button {
+  display:inline-block;
+  padding:.75rem 1rem;
+  border-radius:.35rem;
+  background:#65dbc1;
+  color:#0d303b;
+  font-weight:700;
+  text-decoration:none;
+}
+.r81-investor-button:hover,.r81-investor-button:focus-visible {text-decoration:underline}
+
+.r82-kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.r82-lead{font-size:1.3rem;font-weight:600}.r82-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:2rem 0}.r82-photos figure{background:white;border-radius:12px;overflow:hidden;border:1px solid #c9ddd5}.r82-photos img{border-radius:0;aspect-ratio:4/3}.r82-photos figcaption{padding:1rem;font-size:1rem;opacity:1}.r82-photos small{display:block;font-size:.73rem;color:#526660;margin-top:.3rem}.r82-loop{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap;padding:1.4rem;background:#133b3b;color:white;border-radius:10px;margin-top:1.5rem}.r82-loop span{font-weight:700}.r82-loop b{color:#9de1b5;font-size:1.5rem}.r82-business{background:#eaf1f4;color:#12324a}.r82-revenues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.r82-revenues article{background:white;padding:1.5rem;border-radius:10px;border-top:4px solid #448b77}.r82-revenues span{font-weight:800;color:#34765f}.r82-revenues h3{font-size:1.2rem;line-height:1.35}@media(max-width:900px){.r82-photos{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.r82-revenues{grid-template-columns:1fr}.r82-photos{gap:.6rem}.r82-photos figcaption{padding:.65rem;font-size:.86rem}}
+
+/* R83 – larger editorial photography and revenue model */
+.r79-routes img{aspect-ratio:1.72}.r79-routes>.r79-grid{max-width:1320px}.r77-home #entry .r37-hero-inner{min-height:clamp(36rem,81svh,53rem)}.r59-machine img,.r59-photo img{min-height:clamp(280px,33vw,460px);aspect-ratio:5/4}.r82-photos{gap:1.2rem}.r82-photos img{aspect-ratio:4/3}.r83-numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin:1.4rem 0}.r83-numbers article{padding:1.15rem;background:#11364b;color:white;border-radius:10px}.r83-numbers strong{display:block;color:#a4dfd9;font-size:clamp(1.4rem,2.5vw,2.35rem);line-height:1.15;margin-bottom:.45rem}.r83-numbers small{font-size:.88rem}.r83-example{border-left:4px solid #448b77;background:white;padding:1rem 1.3rem}#business-model{scroll-margin-top:7rem}@media(max-width:850px){.r83-numbers{grid-template-columns:repeat(2,minmax(0,1fr))}.r77-home #entry .r37-hero-inner{min-height:0}.r59-machine img,.r59-photo img{min-height:0}}
+
+/* R84 partner access */
+.r84-access-panel{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;background:#102d42;color:#fff;border-radius:16px;padding:clamp(1.5rem,4vw,3rem)}.r84-access-panel h2,.r84-access-panel .r51-kicker{color:#fff}.r84-access-panel p{max-width:58ch}.r84-access-note,.r84-access-actions small{color:#d1e5e1}.r84-access-actions{display:grid;gap:.8rem}.r84-access-actions a{display:block;padding:1rem 1.1rem;border-radius:6px;font-weight:650;text-decoration:none;text-align:center}.r84-login{background:#c3e7d7;color:#102d42!important}.r84-request{border:1px solid #b4d3d5;color:white!important}@media(max-width:700px){.r84-access-panel{grid-template-columns:1fr;gap:1rem}}
+
+/* R85: consistent full-quality responsive imagery */
+.r82-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}.r82-photos img{aspect-ratio:16/10;object-fit:cover;min-height:0}.r82-photos figcaption{padding:1rem 1.2rem}.r79-card img{aspect-ratio:16/10}.r79-card{border-radius:12px}.r79-card figure{overflow:hidden}.r79-card h2{padding:0.65rem 1rem 1.2rem}.r77-home #entry .r37-hero-photo{opacity:1;image-rendering:auto}.r44-evidence-image img,.r72-photo img,.v39-material-img img{image-rendering:auto;object-fit:contain}.r59-machine img,.r59-photo img{min-height:0;object-fit:contain}.treon-brand img{object-fit:contain}.r79-routes img,.r82-photos img{image-rendering:auto}@media(max-width:550px){.r82-photos{grid-template-columns:1fr}.r82-photos img{aspect-ratio:16/10}}

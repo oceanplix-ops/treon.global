@@ -4,8 +4,8 @@
   const guide = document.getElementById('guided-enquiry');
   if (!form || !guide) return;
 
-  const query = new URLSearchParams(window.__treonPreviewQuery ?? location.search);
-  const hash = window.__treonPreviewHash ?? location.hash;
+  const query = new URLSearchParams(location.search);
+  const hash = location.hash;
   const material = query.get('package');
   if (['technical', 'commercial'].includes(material)) {
     form.elements.namedItem('requested-material').value = material;
@@ -53,11 +53,13 @@
     event.preventDefault();
     prepareEmail();
   });
-  form.addEventListener('input', () => {
+  function resetDraft() {
     panel.hidden = true;
     openEmail.removeAttribute('href');
     if (status) status.textContent = '';
-  });
+  }
+  form.addEventListener('input', resetDraft);
+  form.addEventListener('change', resetDraft);
   document.getElementById('copy-prepared-email').addEventListener('click', async event => {
     const copy = event.currentTarget;
     try {
