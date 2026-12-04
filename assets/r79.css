@@ -99,3 +99,92 @@
 
 /* R85: consistent full-quality responsive imagery */
 .r82-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}.r82-photos img{aspect-ratio:16/10;object-fit:cover;min-height:0}.r82-photos figcaption{padding:1rem 1.2rem}.r79-card img{aspect-ratio:16/10}.r79-card{border-radius:12px}.r79-card figure{overflow:hidden}.r79-card h2{padding:0.65rem 1rem 1.2rem}.r77-home #entry .r37-hero-photo{opacity:1;image-rendering:auto}.r44-evidence-image img,.r72-photo img,.v39-material-img img{image-rendering:auto;object-fit:contain}.r59-machine img,.r59-photo img{min-height:0;object-fit:contain}.treon-brand img{object-fit:contain}.r79-routes img,.r82-photos img{image-rendering:auto}@media(max-width:550px){.r82-photos{grid-template-columns:1fr}.r82-photos img{aspect-ratio:16/10}}
+
+.meon-story {
+  background: #0b2e43;
+  color: #edf5f7;
+  scroll-margin-top: 6rem;
+}
+.meon-story .r51-heading h2 {
+  max-width: 23ch;
+  color: #fff;
+}
+.meon-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.4vw, 2rem);
+  margin-top: 1.75rem;
+}
+.meon-story-card {
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #fff;
+  color: #0b2e43;
+}
+.meon-story-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+.meon-story-copy {
+  padding: clamp(1rem, 2vw, 1.6rem);
+}
+.meon-story-copy h3 {
+  margin: 0 0 .65rem;
+  color: #0b2e43;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+.meon-story-copy p {
+  margin: 0;
+}
+.meon-story .r51-note {
+  margin: 1.4rem 0 0;
+  color: #c9dce5;
+}
+@media (max-width: 850px) {
+  .meon-story-grid {
+    grid-template-columns: 1fr;
+  }
+  .meon-story-card img {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+#pooling {
+  scroll-margin-top: 6rem;
+}
+.pooling-intro {
+  max-width: 70ch;
+}
+.pooling-figures {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+.pooling-figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #d5e4ea;
+  border-radius: .9rem;
+  background: #fff;
+}
+.pooling-figure figcaption {
+  padding: 1rem clamp(1rem, 3vw, 2rem);
+  background: #eef5f7;
+  color: #0b2e43;
+}
+.pooling-figure h3 {
+  margin: 0 0 .35rem;
+  color: inherit;
+}
+.pooling-figure p {
+  max-width: 74ch;
+  margin: 0;
+}
+.pooling-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
