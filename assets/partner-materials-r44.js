@@ -7,9 +7,19 @@
   const query = new URLSearchParams(location.search);
   const hash = location.hash;
   const material = query.get('package');
-  if (['technical', 'commercial'].includes(material)) {
-    form.elements.namedItem('requested-material').value = material;
+  const requestType = form.elements.namedItem('requested-material');
+  const project = form.elements.namedItem('project');
+  const defaultPlaceholder = project.placeholder;
+  if (['technical', 'commercial', 'pilot'].includes(material)) {
+    requestType.value = material;
   }
+
+  function updateProjectPlaceholder() {
+    project.placeholder = requestType.value === 'pilot'
+      ? project.dataset.pilotPlaceholder : defaultPlaceholder;
+  }
+  updateProjectPlaceholder();
+  requestType.addEventListener('change', updateProjectPlaceholder);
   if (material || hash === '#partner-form') guide.open = true;
 
   document.querySelectorAll('a[href="#partner-form"]').forEach(link => {
@@ -41,8 +51,9 @@
     }
 
     preview.value = lines.join('\n');
+    const subject = requestType.value === 'pilot' ? requestType.selectedOptions[0].textContent : title;
     openEmail.href = 'mailto:info@treon.global?subject='
-      + encodeURIComponent('TREON – ' + title) + '&body=' + encodeURIComponent(preview.value);
+      + encodeURIComponent('TREON – ' + subject) + '&body=' + encodeURIComponent(preview.value);
     panel.hidden = false;
     preview.focus();
     panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

@@ -1,3 +1,6 @@
+/zh /en/ 301
+/zh/ /en/ 301
+/zh/* /en/:splat 301
 /cirpal /en/cirpal/ 302
 /cirpal/* /en/cirpal/:splat 302
 /country-master /en/country-master/ 302
@@ -27,8 +30,5 @@
 /it/international-business-development /it/partner-access/ 302
 /it/international-business-development/ /it/partner-access/ 302
 /it/international-business-development/index.html /it/partner-access/ 302
-/zh/international-business-development /zh/partner-access/ 302
-/zh/international-business-development/ /zh/partner-access/ 302
-/zh/international-business-development/index.html /zh/partner-access/ 302
 /international-business-development /en/partner-access/ 302
 /international-business-development/* /en/partner-access/ 302
