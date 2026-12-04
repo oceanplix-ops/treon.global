@@ -188,3 +188,15 @@
   width: 100%;
   height: auto;
 }
+
+.r95-meon-grid,.r95-carbon-grid{display:grid;gap:1rem;margin-top:1.5rem}
+.r95-meon-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.r95-carbon-grid{grid-template-columns:1fr 1fr;align-items:center}
+.r95-meon-grid figure,.r95-carbon-grid figure{margin:0;background:#fff;color:#153343;border:1px solid #dce6eb;border-radius:12px;overflow:hidden}
+.r95-meon-grid img,.r95-carbon-grid img{display:block;width:100%;height:auto}
+.r95-meon-grid img{aspect-ratio:3/4;object-fit:cover}
+.r95-meon-grid figcaption,.r95-carbon-grid figcaption{padding:.9rem 1rem;font-size:.95rem}
+.r95-meon-note{margin-top:1rem;color:#415a68}
+.r95-home-link{margin-top:1rem}
+@media(max-width:850px){.r95-meon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.r95-carbon-grid{grid-template-columns:1fr}}
