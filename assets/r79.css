@@ -200,3 +200,8 @@
 .r95-home-link{margin-top:1rem}
 @media(max-width:850px){.r95-meon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.r95-carbon-grid{grid-template-columns:1fr}}
+
+/* Match the outer edges of the process cards to the entry cards. */
+.r77-home #materials-process > .v39-wrap {
+  width: min(1320px, calc(100% - clamp(2rem, 8vw, 8rem)));
+}
